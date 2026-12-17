@@ -1,0 +1,18 @@
+{
+  "data": {
+    "app_info": [
+      {
+        "what_news": "- Fix some bugs",
+        "force_update": "false",
+        "package_name": "com.banix.musictap.musicdance",
+        "version_code": 1,
+        "version_name": 1.0",
+        "new_package_name": "com.banix.musictap.musicdance"
+      }
+    ]
+  },
+  "meta": {
+    "message": null,
+    "success": 1
+  }
+}
